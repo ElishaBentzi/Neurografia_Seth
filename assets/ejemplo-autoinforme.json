@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "alias": "C-02",
+    "fecha": "2026-11-16",
+    "algoritmo": "ARL",
+    "duracion_min": 75,
+    "nivel": "usuario_basico",
+    "modalidad": "remoto"
+  },
+  "modo": "autoinforme",
+  "supuesto": "Puedo preparar la conversación y pedir la reunión con calma.",
+  "pre": {
+    "suds": 7,
+    "tension": 6,
+    "claridad": 3,
+    "tema_1_0": "Me bloqueo al pedir un aumento"
+  },
+  "post": {
+    "suds": 3,
+    "tension": 2,
+    "claridad": 7,
+    "tema_2_0": "Puedo preparar la conversación por escrito y pedir una reunión"
+  },
+  "tecnica": {
+    "fuente": "autoinforme",
+    "T1": 4,
+    "T2": 4,
+    "T3": 4,
+    "T4": 4,
+    "T5": 4
+  },
+  "lectura": {
+    "L1": 4,
+    "L2": 3,
+    "L3": 3,
+    "L4": 3
+  },
+  "proceso": {
+    "P1": 4,
+    "P2": 3,
+    "P3": 3
+  },
+  "integracion": {
+    "I1": 3,
+    "I2": 3,
+    "I3": 3
+  },
+  "evidencias": {},
+  "cuidado": {
+    "nota": "Se recordó que puede buscar una segunda opinión; la persona prefirió continuar con la lectura.",
+    "segunda_opinion": true
+  },
+  "reflexion": {
+    "insight": "Puedo pedir sin justificarme de más.",
+    "micro_accion": "Escribir el guion de la conversación y pedir la reunión.",
+    "fecha_revision": "2026-11-19"
+  },
+  "lectura_texto": "Según tu descripción, el dibujo tiene centro y capas, pero la zona derecha queda menos trabajada. En el método, el centro contiene el tema y la zona derecha representa el proyecto; la lectura es que el bloqueo está en el paso a la acción, no en la claridad del tema. El color agrupa la base y la figura principal, lo que sugiere un recurso disponible. La próxima hoja debería llevar una línea al borde derecho y cerrar con una acción concreta.",
+  "notas": "Sesión de ejemplo sin imagen: la técnica se estima y la lectura se hace desde la descripción."
+}

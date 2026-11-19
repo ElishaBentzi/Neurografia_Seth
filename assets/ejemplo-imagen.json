@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "alias": "C-01",
+    "fecha": "2026-11-16",
+    "algoritmo": "ARL",
+    "duracion_min": 80,
+    "nivel": "usuario_basico",
+    "modalidad": "remoto"
+  },
+  "modo": "imagen",
+  "supuesto": "Puedo pedir lo que me corresponde, con calma y sin justificarme.",
+  "pre": {
+    "suds": 7,
+    "tension": 6,
+    "claridad": 3,
+    "tema_1_0": "Me bloqueo al pedir un aumento"
+  },
+  "post": {
+    "suds": 3,
+    "tension": 2,
+    "claridad": 7,
+    "tema_2_0": "Puedo preparar la conversación por escrito y pedir una reunión"
+  },
+  "tecnica": {
+    "fuente": "imagen",
+    "T1": 3,
+    "T2": 3,
+    "T3": 3,
+    "T4": 3,
+    "T5": 2
+  },
+  "lectura": {
+    "L1": 3,
+    "L2": 3,
+    "L3": 2,
+    "L4": 3
+  },
+  "proceso": {
+    "P1": 4,
+    "P2": 3,
+    "P3": 3
+  },
+  "integracion": {
+    "I1": 3,
+    "I2": 3,
+    "I3": 3
+  },
+  "evidencias": {
+    "T1": "Curvatura variada y orgánica; dos tramos de ondas repetidas en el borde superior.",
+    "T2": "Quedan 2 esquinas sin suavizar en el borde izquierdo; el resto está redondeado sin picos nuevos.",
+    "T3": "Catarsis amplia y distribuible, con espacios blancos para redondear; coherente con ARL.",
+    "T4": "El dibujo llega a tres bordes; dos grupos de color, azul y ocre.",
+    "T5": "Dos líneas gruesas cruzan la hoja; figura principal remarcada.",
+    "L1": "El círculo central contiene el tema; el cuadrado sostiene la base.",
+    "L2": "Hay centro y jerarquía; el recorrido va de abajo a la derecha.",
+    "L3": "El borde derecho queda vacío; el tema se concentra en la izquierda.",
+    "L4": "Azul en la base y ocre en la figura principal; el rojo aísla el obstáculo."
+  },
+  "imagen": {
+    "calidad": "buena",
+    "consentimiento": true
+  },
+  "cuidado": {
+    "nota": "La persona pidió una pausa en el redondeo; se bajó el ritmo y se retomó.",
+    "segunda_opinion": false
+  },
+  "reflexion": {
+    "insight": "Puedo pedir sin justificarme de más.",
+    "micro_accion": "Escribir el guion de la conversación y pedir la reunión.",
+    "fecha_revision": "2026-11-19"
+  },
+  "lectura_texto": "La catarsis se concentra en la izquierda y el borde derecho queda limpio: el bloqueo se vive desde el cuerpo y la historia, mientras el proyecto queda por ocupar. El círculo central contiene el tema y el cuadrado sostiene la base; el azul en la base y el ocre en la figura principal muestran un recurso disponible, y el rojo aislado marca el obstáculo. La lectura es que el tema pide pasar de la contención a la acción; la próxima hoja debería llevar la línea al borde derecho y cerrar con una conversación concreta.",
+  "notas": "Sesión de ejemplo para probar la lectura con imagen."
+}

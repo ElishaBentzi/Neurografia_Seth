@@ -1,0 +1,360 @@
+{
+  "version": 3,
+  "escala": {
+    "min": 0,
+    "max": 4,
+    "etiquetas": {
+      "0": "ausente",
+      "1": "incipiente",
+      "2": "parcial",
+      "3": "consolidado",
+      "4": "ejemplar y autónomo"
+    }
+  },
+  "bloques": {
+    "T": {
+      "nombre": "Ejecución (fidelidad al método)",
+      "peso": 0.3,
+      "criterios": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ]
+    },
+    "L": {
+      "nombre": "Lectura (símbolos, estructura y espacio)",
+      "peso": 0.3,
+      "criterios": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ]
+    },
+    "P": {
+      "nombre": "Proceso (tema y regulación)",
+      "peso": 0.2,
+      "criterios": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "I": {
+      "nombre": "Integración (sentido y acción)",
+      "peso": 0.2,
+      "criterios": [
+        "I1",
+        "I2",
+        "I3"
+      ]
+    }
+  },
+  "criterios": {
+    "T1": {
+      "nombre": "Línea neurográfica",
+      "bloque": "T",
+      "anclajes": {
+        "0": "Sin línea neurográfica: rectas, geometría o dibujo figurativo.",
+        "1": "Patrón clonado o zigzag mecánico; predominio de rectas.",
+        "2": "Variedad parcial; tramos repetidos evidentes.",
+        "3": "Orgánica y no repetitiva en la mayor parte de la hoja; cruces suficientes.",
+        "4": "Biónica, variada en curvatura y dirección; cruces distribuidos por toda la hoja."
+      },
+      "feedback": {
+        "fortaleza": "Tu línea es orgánica y cambia de dirección: no se queda en un patrón repetido.",
+        "mejora": "Hay tramos repetidos o rectas largas; eso vuelve la línea predecible.",
+        "ejercicio": "Durante 3 minutos, cada vez que la mano quiera repetir un tramo, cambia de dirección y curvatura: llévala hacia donde no la esperas."
+      }
+    },
+    "T2": {
+      "nombre": "Conjugación / redondeo",
+      "bloque": "T",
+      "anclajes": {
+        "0": "Catarsis cruda, sin redondear.",
+        "1": "Menos del 50 % tratado o picos nuevos generalizados.",
+        "2": "50–85 % tratado; rebabas o picos puntuales.",
+        "3": "Prácticamente todo tratado; 1–3 esquinas residuales.",
+        "4": "100 % tratado, sin esquinas nuevas, grosor homogéneo («seda»)."
+      },
+      "feedback": {
+        "fortaleza": "El redondeo está bien resuelto en casi toda la hoja: las intersecciones se ven suaves y sin puntas nuevas.",
+        "mejora": "Quedan esquinas o cruces sin suavizar; en el método es el paso que más trabaja el tema.",
+        "ejercicio": "Divide la hoja en 4 cuadrantes y redondea uno por vez con punta gruesa; al final gira la hoja 90° y revisa de nuevo."
+      }
+    },
+    "T3": {
+      "nombre": "Composición del algoritmo",
+      "bloque": "T",
+      "anclajes": {
+        "0": "No se reconoce la estructura del algoritmo elegido.",
+        "1": "Estructura insinuada, incompleta.",
+        "2": "Estructura presente pero incompleta o desconectada.",
+        "3": "Estructura completa y conectada.",
+        "4": "Estructura completa, jerarquizada, con variación de escala deliberada."
+      },
+      "feedback": {
+        "fortaleza": "La estructura del algoritmo se reconoce y está conectada.",
+        "mejora": "La composición está incompleta o desconectada; el algoritmo pierde su función.",
+        "ejercicio": "Antes de seguir, nombra en voz alta las partes que faltan y dibújalas con línea neurográfica; después conéctalas con el resto."
+      }
+    },
+    "T4": {
+      "nombre": "Integración: figura-fondo y color",
+      "bloque": "T",
+      "anclajes": {
+        "0": "Islas sin unir; color decorativo.",
+        "1": "Intento aislado de unión; color suelto.",
+        "2": "Unión parcial; uno o dos grupos de color poco definidos.",
+        "3": "Figura y fondo integrados en la mayor parte; 2–3 grupos de color con sentido.",
+        "4": "Integración total, sin islas; color con jerarquía y grupos coherentes."
+      },
+      "feedback": {
+        "fortaleza": "La figura y el fondo están integrados; el color une las zonas.",
+        "mejora": "El dibujo queda como islas o el color no integra.",
+        "ejercicio": "Rellena los espacios vacíos, redondea los cruces y elige un color que recorra al menos tres zonas."
+      },
+      "nota": "Si el dibujo es monocromo declarado, evalúa solo la figura-fondo; la ausencia de color no resta."
+    },
+    "T5": {
+      "nombre": "Cierre: campo, fijación y estilo",
+      "bloque": "T",
+      "anclajes": {
+        "0": "Sin cierre: no hay campo, fijación ni estilo.",
+        "1": "Cierre mínimo y plano.",
+        "2": "Cierre parcial; falta contraste o unidad; campo o fijación superpuestos.",
+        "3": "Líneas de campo, fijación y estilo coherentes; sin superposiciones.",
+        "4": "Cierre vivo y armónico; campo y fijación integrados, no superpuestos."
+      },
+      "feedback": {
+        "fortaleza": "El cierre está resuelto: líneas de campo, fijación y estilo dan unidad.",
+        "mejora": "El cierre es plano o incompleto; falta campo, fijación o estilo.",
+        "ejercicio": "Traza 2 líneas de borde a borde, remarca la forma solución y ajusta el estilo sin añadir adornos."
+      }
+    },
+    "L1": {
+      "nombre": "Coherencia simbólica del alfabeto",
+      "bloque": "L",
+      "anclajes": {
+        "0": "Las formas no se relacionan con el tema ni con el alfabeto.",
+        "1": "Formas sueltas, usadas como decoración.",
+        "2": "El alfabeto aparece, pero no termina de organizar el tema.",
+        "3": "El círculo, el cuadrado, el triángulo o la línea se usan con intención y dialogan con el tema.",
+        "4": "El alfabeto organiza el tema y permite una lectura clara y coherente."
+      },
+      "feedback": {
+        "fortaleza": "El alfabeto está al servicio del tema: las formas no son decorativas, construyen una lectura.",
+        "mejora": "Las formas aparecen sueltas; el alfabeto no termina de organizar el tema.",
+        "ejercicio": "Elige una forma para el tema y otra para el obstáculo; dibújalas, conéctalas y explica qué relación tienen."
+      }
+    },
+    "L2": {
+      "nombre": "Estructura arquetípica",
+      "bloque": "L",
+      "anclajes": {
+        "0": "No hay centro, jerarquía ni estructura reconocible.",
+        "1": "Estructura mínima; todo está disperso.",
+        "2": "Hay una estructura parcial, pero no organiza la lectura.",
+        "3": "Centro, jerarquía y recorrido claros; la estructura arquetípica se reconoce.",
+        "4": "Estructura compleja y coherente que organiza el tema y sostiene la lectura."
+      },
+      "feedback": {
+        "fortaleza": "Hay una estructura arquetípica clara: centro, jerarquía y un recorrido que se puede leer.",
+        "mejora": "La estructura es difusa; no hay un centro o una jerarquía que organice la lectura.",
+        "ejercicio": "Antes de colorear, marca el centro y decide qué forma gobierna; ordena las demás alrededor."
+      }
+    },
+    "L3": {
+      "nombre": "Lectura del espacio",
+      "bloque": "L",
+      "anclajes": {
+        "0": "El espacio no se usa; el dibujo es un garabato sin relación con la hoja.",
+        "1": "Uso mínimo del espacio; todo se concentra en una zona.",
+        "2": "Uso parcial; algunos bordes, distancias o zonas aparecen.",
+        "3": "Bordes, zonas, escala o distancia dicen algo del tema.",
+        "4": "El espacio y la composición sostienen una lectura profunda y coherente."
+      },
+      "feedback": {
+        "fortaleza": "El espacio está usado con intención: los bordes, las distancias y las zonas dicen algo del tema.",
+        "mejora": "El dibujo se concentra en una zona y deja el resto vacío; el espacio no participa de la lectura.",
+        "ejercicio": "Lleva una línea al borde opuesto y sitúa el obstáculo a la distancia que sientas; después explica por qué."
+      }
+    },
+    "L4": {
+      "nombre": "Lectura del color",
+      "bloque": "L",
+      "anclajes": {
+        "0": "Color puramente decorativo; el monocromo declarado se puntúa como null, no como 0.",
+        "1": "Color suelto, sin relación con el tema.",
+        "2": "Uno o dos grupos de color, pero no organizan la lectura.",
+        "3": "El color agrupa, enfatiza o separa zonas con sentido.",
+        "4": "El color tiene intención, jerarquía y una lectura clara dentro del tema."
+      },
+      "feedback": {
+        "fortaleza": "El color agrupa y enfatiza; no decora.",
+        "mejora": "El color está disperso o decora; no ayuda a leer el tema.",
+        "ejercicio": "Elige tres grupos de color: uno para el tema, uno para el recurso y uno para lo que queda fuera; coloréalos en ese orden."
+      },
+      "nota": "El monocromo declarado es una variante válida: L4 = null, no 0. También se lee el color ausente y el color compartido entre figuras."
+    },
+    "P1": {
+      "nombre": "Tema, creencia y supuesto",
+      "bloque": "P",
+      "anclajes": {
+        "0": "Tema de terceros o ausente; creencia no nombrada.",
+        "1": "Vago, intensidad fuera de rango o supuesto en futuro.",
+        "2": "Propio pero difuso; creencia o supuesto parcial.",
+        "3": "Propio, concreto, 4–7; creencia separada del hecho; supuesto en presente y natural.",
+        "4": "Propio, concreto; creencia nombrada y supuesto natural sobre lo que depende de la persona."
+      },
+      "feedback": {
+        "fortaleza": "El tema es tuyo, la creencia está nombrada y el supuesto se siente natural.",
+        "mejora": "El tema es vago, la creencia no está nombrada o el supuesto está en futuro o forzado.",
+        "ejercicio": "Reformula el tema en primera persona; escribe la creencia que lo hace inevitable; formula el supuesto en presente y comprueba si se siente natural."
+      }
+    },
+    "P2": {
+      "nombre": "Regulación y cuerpo",
+      "bloque": "P",
+      "anclajes": {
+        "0": "La sesión se interrumpió sin cierre o el cuerpo no apareció.",
+        "1": "Interrupciones con malestar alto; registro corporal genérico.",
+        "2": "Terminó con ayuda y el cuerpo aparece de forma parcial.",
+        "3": "Completó el ciclo con autorregulación y registro corporal.",
+        "4": "Completó con recursos propios, el malestar bajó ≥3 y el cuerpo fue parte de la lectura."
+      },
+      "feedback": {
+        "fortaleza": "Completaste el ciclo y el cuerpo fue parte del proceso.",
+        "mejora": "El proceso se sostuvo con esfuerzo o el cuerpo quedó fuera de la lectura.",
+        "ejercicio": "Haz dos pausas de 3 respiraciones y anota dónde sentiste el tema al empezar, a mitad y al cerrar."
+      }
+    },
+    "P3": {
+      "nombre": "Resistencia y decisiones",
+      "bloque": "P",
+      "anclajes": {
+        "0": "Se detuvo al aparecer la resistencia.",
+        "1": "Evitó zonas o dejó esquinas sin tratar.",
+        "2": "Siguió con prisas o evitación marcada.",
+        "3": "Reconoció la resistencia y continuó.",
+        "4": "La nombró, la usó como información y completó el barrido."
+      },
+      "feedback": {
+        "fortaleza": "Reconociste la resistencia y continuaste sin abandonar el barrido.",
+        "mejora": "Evitaste zonas o dejaste esquinas sin tratar cuando apareció la incomodidad.",
+        "ejercicio": "Gira la hoja 90° y empieza por la zona que menos te guste; redondea solo esa zona durante 5 minutos."
+      }
+    },
+    "I1": {
+      "nombre": "Tema 2.0 y palabra",
+      "bloque": "I",
+      "anclajes": {
+        "0": "Repite el tema inicial.",
+        "1": "Cambio superficial («estoy mejor»).",
+        "2": "Reencuadre parcial y poco específico.",
+        "3": "Reencuadre claro y coherente con el supuesto.",
+        "4": "Reencuadre con mecanismo o decisión, dicho en presente y en primera persona."
+      },
+      "feedback": {
+        "fortaleza": "El cierre muestra un reencuadre claro y coherente con el supuesto.",
+        "mejora": "El cierre repite el tema inicial, se queda en «estoy mejor» o no coincide con el supuesto.",
+        "ejercicio": "Escribe el cierre con la fórmula «puedo X porque Y», en presente y en primera persona; compáralo con el supuesto."
+      }
+    },
+    "I2": {
+      "nombre": "Acción concreta",
+      "bloque": "I",
+      "anclajes": {
+        "0": "Ninguna.",
+        "1": "Intención vaga.",
+        "2": "Acción concreta sin fecha.",
+        "3": "Acción concreta y fecha.",
+        "4": "Acción, fecha, criterio de verificación y recurso de apoyo."
+      },
+      "feedback": {
+        "fortaleza": "La acción es concreta y tiene fecha.",
+        "mejora": "La acción es vaga o no tiene fecha; no se puede verificar.",
+        "ejercicio": "Define una acción de 10 minutos, un día y una señal de que la hiciste; escríbelo en el dibujo."
+      }
+    },
+    "I3": {
+      "nombre": "Transferencia",
+      "bloque": "I",
+      "anclajes": {
+        "0": "No identifica aprendizaje.",
+        "1": "«Me relajé» sin más.",
+        "2": "Beneficio sin traslado.",
+        "3": "Recurso identificado y cuándo reutilizarlo.",
+        "4": "Recurso y aplicación concreta en otro contexto."
+      },
+      "feedback": {
+        "fortaleza": "Identificaste un recurso que puedes reutilizar en otro contexto.",
+        "mejora": "El aprendizaje se queda en «me relajé» y no se traslada.",
+        "ejercicio": "Nombra una situación de la semana en la que puedas usar lo que aprendiste y cómo lo harías."
+      }
+    }
+  },
+  "t3_por_algoritmo": {
+    "ARL": "Catarsis amplia y distribuible, con espacio para redondear; no una isla.",
+    "NeuroLoto": "Centro o semilla + ≥3 anillos/capas con pétalos, conectados y con contenido nombrado (hoja o leyenda); plantilla de compás válida; no exige número fijo de pétalos.",
+    "NeuroÁrbol": "Variante A: raíces/cualidades + tronco/centro con recursos + 3–12 frutos conectados; copa y plazo opcionales. Variante B: raíces/tronco/copa/frutos conectados; ≥3 raíces; frutos con plazo.",
+    "NeuroCírculo": "Contenedor permeable e interior conjugado; no una cárcel.",
+    "NeuroMandala": "A: 7 niveles nombrados y conjugados. B: mandala familiar con centro, generaciones y vínculos nombrados; el cliente nombra cada nivel o vínculo.",
+    "NeuroComposición": "Figuras con significado declarado, escala, distancia y jerarquía justificadas; conexiones conjugadas.",
+    "NeuroMetas": "Meta observable, al menos 2 impulsores y primer paso con fecha.",
+    "NeuroLínea de Tiempo": "Eje con presente identificable y al menos 3 hitos futuros con fecha y recurso.",
+    "NeuroLluvia": "Dirección descendente clara, campo de recogida y conjugación.",
+    "NeuroRetrato": "Óvalo esquemático, al menos 3 facetas nombradas y lenguaje de aceptación.",
+    "NeuroEspiral": "Espiral continua no mecánica, respiración más lenta y cierre estable; sin mareo."
+  },
+  "bandas": [
+    {
+      "hasta": 1.49,
+      "nombre": "iniciación",
+      "descripcion": "Primer contacto; el foco está en completar el ciclo y sostener el proceso."
+    },
+    {
+      "hasta": 2.49,
+      "nombre": "en desarrollo",
+      "descripcion": "Hay estructura y recursos, pero algunos pasos quedan incompletos."
+    },
+    {
+      "hasta": 3.49,
+      "nombre": "consolidado",
+      "descripcion": "El método se aplica con autonomía y cierre; la lectura es clara."
+    },
+    {
+      "hasta": 4.0,
+      "nombre": "avanzado",
+      "descripcion": "Ejecución sólida, lectura profunda y transferencia; el foco pasa a la serie."
+    }
+  ],
+  "cuidado": {
+    "principio": "Acompañas, no filtras. La persona decide; los profesionales son una mirada más, no la verdad.",
+    "conversacion": "¿Cómo estás ahora? ¿Hay algo que necesites que tenga en cuenta para regular el ritmo?",
+    "malestar": "Quédate, baja el ritmo, valida y ofrece opciones: seguir, ajustar, parar o retomar otro día.",
+    "emergencia": "No pauses la atención ni cortes el vínculo: mantén la calma, acompaña y sugiere una segunda opinión. Si hay peligro inmediato, ofrece recursos de emergencia sin abandonar.",
+    "menores": "Sugiere que acompañe un adulto de confianza; no lo exijas como condición. La autoobservación vale a cualquier edad.",
+    "segunda_opinion": "Ofrécela como opción, nunca como condición. Los profesionales también se equivocan; son una mirada más."
+  },
+  "confianza": {
+    "media_alta": "Imagen buena, evidencia en al menos 7 de los 9 criterios T/L y como máximo 1 nulo.",
+    "media": "Imagen aceptable o evidencia escasa.",
+    "limitada": "Sin imagen: lectura a partir de la descripción, sin verificación visual.",
+    "insuficiente": "Más del 30 % de criterios nulos en algún bloque; lectura parcial."
+  },
+  "recomendaciones": {
+    "redondeo": "Antes de avanzar, dedica una hoja a redondear todas las intersecciones; el resto de la lectura depende de ese paso.",
+    "reiniciar": "Repite un ARL express con un tema más ligero y acompañamiento; el objetivo es completar el ciclo.",
+    "revisar_encuadre": "Revisa el tema y la intensidad; reformula antes de otra sesión y ajusta el ritmo.",
+    "profundizar_lectura": "La técnica está, pero la lectura es superficial. Repite una hoja buscando el símbolo, el espacio y el color antes de avanzar.",
+    "avanzar": "Puedes avanzar al siguiente algoritmo de la serie; deja 3–7 días entre hojas y mantén el tema.",
+    "consolidar": "Consolida con una serie de 3 hojas sobre el mismo tema, 3–7 días entre hojas.",
+    "completar_datos": "Faltan datos para una lectura completa; pide lo que falta o una foto mejor.",
+    "acompanar": "Sigue acompañando y ajusta el ritmo; no fuerces un resultado. La autoobservación es el objetivo.",
+    "segunda_opinion": "Si quieres, busca una segunda opinión; no es obligatorio. Te ayudo a preparar qué contarle."
+  },
+  "nota_alcance": "Lectura formativa basada en el método de neurografía. Es una interpretación que se confirma contigo, no una medida psicométrica."
+}

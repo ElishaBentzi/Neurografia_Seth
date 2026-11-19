@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "alias": "C-01",
+    "fecha": "AAAA-MM-DD",
+    "algoritmo": "ARL",
+    "duracion_min": 75,
+    "nivel": "usuario_basico",
+    "modalidad": "remoto"
+  },
+  "modo": "imagen",
+  "supuesto": "",
+  "pre": {
+    "suds": null,
+    "tension": null,
+    "claridad": null,
+    "tema_1_0": ""
+  },
+  "post": {
+    "suds": null,
+    "tension": null,
+    "claridad": null,
+    "tema_2_0": ""
+  },
+  "tecnica": {
+    "fuente": "imagen",
+    "T1": null,
+    "T2": null,
+    "T3": null,
+    "T4": null,
+    "T5": null
+  },
+  "lectura": {
+    "L1": null,
+    "L2": null,
+    "L3": null,
+    "L4": null
+  },
+  "proceso": {
+    "P1": null,
+    "P2": null,
+    "P3": null
+  },
+  "integracion": {
+    "I1": null,
+    "I2": null,
+    "I3": null
+  },
+  "evidencias": {},
+  "imagen": {
+    "calidad": "buena",
+    "consentimiento": true
+  },
+  "cuidado": {
+    "nota": "",
+    "segunda_opinion": false
+  },
+  "reflexion": {
+    "insight": "",
+    "micro_accion": "",
+    "fecha_revision": ""
+  },
+  "lectura_texto": "",
+  "notas": ""
+}

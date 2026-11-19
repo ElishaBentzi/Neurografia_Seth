@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:neurografia:sesion:3",
+  "$comment": "Contrato completo de una sesión de lectura. evaluar_sesion.py es la autoridad operativa y admite sesiones parciales con criterios null.",
+  "title": "Registro de sesión de neurografía",
+  "description": "JSON que consume evaluar_sesion.py. Los valores null significan «no evaluable». La lectura es formativa y se confirma con la persona.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meta", "modo", "pre", "post", "tecnica", "lectura", "proceso", "integracion"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["alias", "fecha", "algoritmo", "duracion_min", "nivel"],
+      "properties": {
+        "alias": {"type": "string", "minLength": 1, "maxLength": 40},
+        "fecha": {"type": "string"},
+        "algoritmo": {
+          "type": "string",
+          "enum": ["ARL", "NeuroLoto", "NeuroÁrbol", "NeuroCírculo", "NeuroMandala", "NeuroComposición", "NeuroMetas", "NeuroLínea de Tiempo", "NeuroLluvia", "NeuroRetrato", "NeuroEspiral"]
+        },
+        "duracion_min": {"type": "number", "minimum": 0, "maximum": 600},
+        "nivel": {"type": "string", "enum": ["usuario_basico", "especialista", "instructor", "desconocido"]},
+        "modalidad": {"type": "string", "enum": ["remoto", "presencial", "mixto"]}
+      }
+    },
+    "modo": {"type": "string", "enum": ["imagen", "autoinforme"]},
+    "supuesto": {"type": "string"},
+    "pre": {"$ref": "#/$defs/momento"},
+    "post": {"$ref": "#/$defs/momento"},
+    "tecnica": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fuente", "T1", "T2", "T3", "T4", "T5"],
+      "properties": {
+        "fuente": {"type": "string", "enum": ["imagen", "autoinforme"]},
+        "T1": {"$ref": "#/$defs/notaONull"},
+        "T2": {"$ref": "#/$defs/notaONull"},
+        "T3": {"$ref": "#/$defs/notaONull"},
+        "T4": {"$ref": "#/$defs/notaONull"},
+        "T5": {"$ref": "#/$defs/notaONull"}
+      }
+    },
+    "lectura": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["L1", "L2", "L3", "L4"],
+      "properties": {
+        "L1": {"$ref": "#/$defs/notaONull"},
+        "L2": {"$ref": "#/$defs/notaONull"},
+        "L3": {"$ref": "#/$defs/notaONull"},
+        "L4": {"$ref": "#/$defs/notaONull"}
+      }
+    },
+    "proceso": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["P1", "P2", "P3"],
+      "properties": {
+        "P1": {"$ref": "#/$defs/notaONull"},
+        "P2": {"$ref": "#/$defs/notaONull"},
+        "P3": {"$ref": "#/$defs/notaONull"}
+      }
+    },
+    "integracion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["I1", "I2", "I3"],
+      "properties": {
+        "I1": {"$ref": "#/$defs/notaONull"},
+        "I2": {"$ref": "#/$defs/notaONull"},
+        "I3": {"$ref": "#/$defs/notaONull"}
+      }
+    },
+    "evidencias": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "T1": {"type": "string"}, "T2": {"type": "string"}, "T3": {"type": "string"},
+        "T4": {"type": "string"}, "T5": {"type": "string"},
+        "L1": {"type": "string"}, "L2": {"type": "string"}, "L3": {"type": "string"}, "L4": {"type": "string"},
+        "P1": {"type": "string"}, "P2": {"type": "string"}, "P3": {"type": "string"},
+        "I1": {"type": "string"}, "I2": {"type": "string"}, "I3": {"type": "string"}
+      }
+    },
+    "imagen": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["calidad", "consentimiento"],
+      "properties": {
+        "calidad": {"type": "string", "enum": ["buena", "aceptable", "insuficiente"]},
+        "consentimiento": {"const": true}
+      }
+    },
+    "cuidado": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "nota": {"type": "string"},
+        "segunda_opinion": {"type": "boolean"}
+      }
+    },
+    "reflexion": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "insight": {"type": "string"},
+        "micro_accion": {"type": "string"},
+        "fecha_revision": {"type": "string"}
+      }
+    },
+    "lectura_texto": {"type": "string"},
+    "notas": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"modo": {"const": "imagen"}}},
+      "then": {"required": ["imagen"], "properties": {"tecnica": {"properties": {"fuente": {"const": "imagen"}}}}}
+    },
+    {
+      "if": {"properties": {"modo": {"const": "autoinforme"}}},
+      "then": {"properties": {"tecnica": {"properties": {"fuente": {"const": "autoinforme"}}}}}
+    }
+  ],
+  "$defs": {
+    "notaONull": {"type": ["integer", "null"], "minimum": 0, "maximum": 4},
+    "momento": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["suds", "tension", "claridad"],
+      "properties": {
+        "suds": {"type": ["number", "null"], "minimum": 0, "maximum": 10},
+        "tension": {"type": ["number", "null"], "minimum": 0, "maximum": 10},
+        "claridad": {"type": ["number", "null"], "minimum": 0, "maximum": 10},
+        "tema_1_0": {"type": "string"},
+        "tema_2_0": {"type": "string"}
+      }
+    }
+  }
+}
