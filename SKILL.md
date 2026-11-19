@@ -153,13 +153,13 @@ Ejemplo:
 
 ### Cálculo y devolución (siempre con script)
 
-Desde la raíz del proyecto:
+Desde la carpeta de la skill:
 
 ```bash
-python skills/neurografia/scripts/evaluar_sesion.py --plantilla > sesion.json
-python skills/neurografia/scripts/evaluar_sesion.py --entrada sesion.json \
+python scripts/evaluar_sesion.py --plantilla > sesion.json
+python scripts/evaluar_sesion.py --entrada sesion.json \
     --salida devolucion.md --json resultados.json
-python skills/neurografia/scripts/evaluar_sesion.py --self-test
+python scripts/evaluar_sesion.py --self-test
 ```
 
 El script calcula bloques, total, banda, confianza y recomendación. No sustituye la lectura: la ordena y la deja lista para que tú la escribas.
