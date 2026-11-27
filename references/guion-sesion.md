@@ -104,6 +104,8 @@ Si se quedó en el centro, no lo corrijas: pídele **una línea más** que atrav
 
 **No confundas esto con la catarsis.** La catarsis del ARL es rápida y espontánea, pero también cruza la hoja y no se queda en una isla. La línea neurográfica —la de la conjugación y la de las líneas de campo— es lenta, dirigida y sin repetición. Son dos velocidades del mismo trazo; el error es usar la velocidad de la catarsis para todo.
 
+### 3.1 Reglas del guiado
+
 1. Da una instrucción corta y espera «hecho», «listo» o una pregunta.
 2. No dibujes por el cliente y no corrijas la estética. Puedes nombrar lo que ves, pero la lectura completa se hace al final, con la hoja cerrada.
 3. En el **redondeo**, insiste en todas las intersecciones, sin picos nuevos y con grosor homogéneo.
