@@ -8,6 +8,7 @@
     "modalidad": "remoto"
   },
   "modo": "imagen",
+  "observaciones": [],
   "supuesto": "",
   "pre": {
     "suds": null,

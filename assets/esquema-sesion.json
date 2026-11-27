@@ -25,6 +25,12 @@
       }
     },
     "modo": {"type": "string", "enum": ["imagen", "autoinforme"]},
+    "observaciones": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "maxItems": 7,
+      "description": "5–7 observaciones concretas de la hoja (qué, dónde, cuánto). Obligatorias con imagen: son la prueba de visión."
+    },
     "supuesto": {"type": "string"},
     "pre": {"$ref": "#/$defs/momento"},
     "post": {"$ref": "#/$defs/momento"},

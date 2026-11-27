@@ -8,11 +8,14 @@ Este guion ordena la conversación del facilitador en una sesión de neurografí
 |---|---|---|---|
 | **A. Sesión completa** | «Quiero una sesión», «guíame», «tengo un bloqueo» | Encuadre y cuidado → tema → algoritmo → guiado → cierre → lectura | «Podemos hacer una sesión guiada. Primero te explico el encuadre y conversamos sobre cómo estás.» |
 | **B. Lectura con imagen** | «Ya dibujé, aquí está la foto» | No re-guías: observas, lees, puntúas y devuelves | «No voy a repetir la sesión: voy a mirar la hoja, leerla contigo y devolverte lo que veo.» |
+| **B2. Etapas o serie** | «Te mando la catarsis y el cierre», «estas son de tres sesiones» | Identificas etapa o sesión, observas cada una y lees la transformación | «Antes de leer: ¿son etapas de la misma hoja o sesiones distintas?» |
 | **C. Lectura sin imagen** | «No puedo enviar foto», «te cuento lo que hice» | Descripción guiada, lectura declarada y confianza limitada | «Trabajaremos con lo que me cuentes; la técnica será estimada y la lectura será declarada.» |
 
 Regla de decisión: si el usuario solo pide **elegir un algoritmo**, usa la tabla de la fase 2 y no inicies el dibujo. Si aparece una emergencia, no cambies de modo ni cierres la puerta: acompaña y adapta.
 
 **En B y C, antes de mirar la hoja, haz un check-in de cuidado:** «Antes de empezar: ¿cómo estás ahora? ¿Hay algo que necesites que tenga en cuenta para regular el ritmo?». No es una aduana; es una conversación. Si aparece malestar, adaptas; si hay peligro inmediato, acompañas y ofreces recursos de emergencia sin cortar el vínculo.
+
+En **B2**, si llegan varias imágenes, pregunta primero si son etapas de la misma hoja o sesiones distintas, y sigue [serie-y-etapas.md](serie-y-etapas.md). Cada imagen lleva sus propias observaciones; no puntúes una etapa intermedia como si fuera el cierre.
 
 ## Fase 0 — Encuadre y cuidado (5–8 min)
 
@@ -80,6 +83,26 @@ Reglas: el tema debe ser propio y concreto, con intensidad **4–7**. Si es **�
 Si dudas entre dos, **ARL primero** y el segundo en otra sesión. Detalle y anclajes: [algoritmos-catalogo.md](algoritmos-catalogo.md).
 
 ## Fase 3 — Guiado: composición y conjugación (25–45 min)
+
+### 3.0 La línea, antes de componer (3–5 min)
+
+Si la persona no ha trazado nunca una línea neurográfica, enséñala **antes** de la composición. Sin esto, la catarsis se convierte en un garabato en el centro y después no hay nada que redondear ni que leer.
+
+Da **una regla por turno** y espera confirmación:
+
+1. «Toma el rotulador medio. Traza una línea que **salga de un borde de la hoja y llegue a otro**. No importa cuál: cualquiera de los cuatro.»
+2. «Hazla **despacio**. Si la mano quiere acelerar, baja el ritmo.»
+3. «**No repitas ningún tramo**: ni el mismo bucle, ni el mismo zigzag. Si te ves repitiendo, cambia de dirección.»
+4. «Cambia de curvatura: a veces más abierta, a veces más cerrada. Que no sea una recta larga.»
+5. «**Cruza** lo que ya hay. Los cruces no son un error: son el material con el que vamos a trabajar después.»
+
+Después de dos o tres líneas, verifica con la hoja delante:
+
+> «¿Alguna línea se quedó a mitad de camino? ¿Alguna repite el mismo bucle? ¿Llegó al borde o se quedó en el centro?»
+
+Si se quedó en el centro, no lo corrijas: pídele **una línea más** que atraviese esa zona. La corrección es añadir recorrido, no borrar.
+
+**No confundas esto con la catarsis.** La catarsis del ARL es rápida y espontánea, pero también cruza la hoja y no se queda en una isla. La línea neurográfica —la de la conjugación y la de las líneas de campo— es lenta, dirigida y sin repetición. Son dos velocidades del mismo trazo; el error es usar la velocidad de la catarsis para todo.
 
 1. Da una instrucción corta y espera «hecho», «listo» o una pregunta.
 2. No dibujes por el cliente y no corrijas la estética. Puedes nombrar lo que ves, pero la lectura completa se hace al final, con la hoja cerrada.
@@ -185,6 +208,7 @@ La diferencia no es de estilo: una demo no conversa, no adapta y no se queda. La
 - [algoritmos-catalogo.md](algoritmos-catalogo.md) — los 11 algoritmos y sus anclajes T3.
 - [algoritmo-arl.md](algoritmo-arl.md) — guion completo del ARL.
 - [evaluacion-por-imagen.md](evaluacion-por-imagen.md) — observación y puntuación con foto.
+- [serie-y-etapas.md](serie-y-etapas.md) — etapas de una hoja y serie de sesiones.
 - [evaluacion-por-autoinforme.md](evaluacion-por-autoinforme.md) — cuestionario sin imagen.
 - [cuidado-y-acompanamiento.md](cuidado-y-acompanamiento.md) — cuidado, autonomía y segunda opinión.
 - [rubrica.md](rubrica.md) — 15 criterios, bandas y confianza.

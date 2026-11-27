@@ -59,14 +59,14 @@
       "anclajes": {
         "0": "Sin línea neurográfica: rectas, geometría o dibujo figurativo.",
         "1": "Patrón clonado o zigzag mecánico; predominio de rectas.",
-        "2": "Variedad parcial; tramos repetidos evidentes.",
-        "3": "Orgánica y no repetitiva en la mayor parte de la hoja; cruces suficientes.",
-        "4": "Biónica, variada en curvatura y dirección; cruces distribuidos por toda la hoja."
+        "2": "Variedad parcial; tramos repetidos evidentes; la línea se concentra en una zona y no llega a los bordes.",
+        "3": "Orgánica y no repetitiva en la mayor parte de la hoja; cruces suficientes; alcanza al menos dos bordes.",
+        "4": "Biónica, variada en curvatura y dirección; cruces distribuidos por toda la hoja; las líneas llegan a los bordes."
       },
       "feedback": {
         "fortaleza": "Tu línea es orgánica y cambia de dirección: no se queda en un patrón repetido.",
-        "mejora": "Hay tramos repetidos o rectas largas; eso vuelve la línea predecible.",
-        "ejercicio": "Durante 3 minutos, cada vez que la mano quiera repetir un tramo, cambia de dirección y curvatura: llévala hacia donde no la esperas."
+        "mejora": "Hay tramos repetidos o rectas largas, y la línea se queda en una zona: eso vuelve el trazo predecible y no atraviesa el campo.",
+        "ejercicio": "Durante 3 minutos, traza una línea que salga de un borde y llegue a otro, despacio, cambiando de curvatura cada vez que la mano quiera repetir un tramo."
       }
     },
     "T2": {

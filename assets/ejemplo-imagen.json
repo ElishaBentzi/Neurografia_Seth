@@ -8,6 +8,13 @@
     "modalidad": "remoto"
   },
   "modo": "imagen",
+  "observaciones": [
+    "El círculo central mide unos 6 cm y está rodeado por 4 cm de blanco.",
+    "Ocho cruces sin redondear en el cuadrante inferior izquierdo; en el resto de la hoja hay tres.",
+    "El borde derecho queda limpio: ninguna línea lo alcanza.",
+    "Dos grupos de azul en la base, separados por una franja blanca.",
+    "El ocre aparece solo en la figura central; el rojo aísla una forma pequeña a la izquierda."
+  ],
   "supuesto": "Puedo pedir lo que me corresponde, con calma y sin justificarme.",
   "pre": {
     "suds": 7,

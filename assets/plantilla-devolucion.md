@@ -7,7 +7,11 @@
 
 ## 1. Lectura del dibujo
 
-Lo que veo y lo que el método permite leer:
+**Lo que veo:**
+
+{{observaciones}}
+
+Lo que el método permite leer:
 
 - **L1 · Coherencia simbólica del alfabeto ({{L1}}/4):** {{lectura_L1}}
 - **L2 · Estructura arquetípica ({{L2}}/4):** {{lectura_L2}}

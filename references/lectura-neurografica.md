@@ -2,14 +2,17 @@
 
 Este es el corazón de la skill. No evalúa solo si el dibujo está bien hecho: **lee lo que el dibujo dice**. La lectura se hace dentro del lenguaje de la neurografía y se contrasta con el cliente. Es una interpretación fundamentada, con evidencia visual y una hipótesis que se confirma o se corrige contigo, no una adivinación.
 
-## 1. La secuencia: pregunta inicial y cinco capas
+## 1. La secuencia: pregunta inicial y seis capas
 
 0. **Preguntar.** «¿Qué ves aquí? ¿Qué te llama la atención?». La asociación de la persona va primero.
-1. **Observar.** Qué hay en la hoja: formas, líneas, colores, zonas, tamaños, distancias, vacíos, bordes.
-2. **Asociar con el método.** Qué dicen el alfabeto, la composición, el color y el algoritmo sobre eso que se ve.
-3. **Formular una hipótesis.** Qué puede significar para el tema de la persona. Se dice como lectura, no como hecho.
-4. **Confirmar con la persona.** «¿Te resuena?», «¿qué se mueve cuando lo digo?», «¿qué cambiarías?».
-5. **Recomendar.** Qué paso, algoritmo o práctica se sigue. La lectura termina en una acción, no en una etiqueta.
+1. **Observar.** Cinco a siete cosas concretas: qué, dónde y cuánto. Formas, líneas, colores, zonas, tamaños, distancias, vacíos, bordes. Sin adjetivos evaluativos.
+2. **Zonas y recorrido.** Dónde se concentra, qué borde queda limpio, por dónde entra la mirada, dónde se detiene y qué zona no se visita.
+3. **Asociar con el método.** Qué dicen el alfabeto, la composición, el color y el algoritmo sobre eso que se ve.
+4. **Formular una hipótesis.** Qué puede significar para el tema de la persona. Se dice como lectura, no como hecho.
+5. **Confirmar con la persona.** «¿Te resuena?», «¿qué se mueve cuando lo digo?», «¿qué cambiarías?».
+6. **Recomendar.** Qué paso, algoritmo o práctica se sigue. La lectura termina en una acción, no en una etiqueta.
+
+**La prueba de visión.** Si no puedes escribir cinco observaciones que solo se vean en la hoja, no la estás viendo. No interpretes: pide otra foto o pasa a descripción declarada. Y no confundas observar con repetir: lo que la persona ya contó no es una observación, es el relato.
 
 ## 2. El alfabeto
 
@@ -64,14 +67,30 @@ Y el supuesto se lee en lo que aparece cuando el dibujo se abre: el centro que c
 
 ### Zonas de la hoja (lente, no ley)
 
-- **Centro:** el yo, el núcleo del tema, lo que sostiene.
-- **Izquierda:** lo que viene de atrás, lo receptivo, la historia.
-- **Derecha:** lo que va hacia delante, la acción, el proyecto.
-- **Arriba:** lo mental, lo ideal, la imagen.
-- **Abajo:** el cuerpo, la base, lo que pesa.
-- **Bordes:** el límite con el contexto.
+| Zona | Lente | Pregunta |
+|---|---|---|
+| **Centro** | El yo, el núcleo del tema, el presente | «¿Qué sostiene el tema? ¿Qué dejarías en el centro?» |
+| **Izquierda** | Lo que viene de atrás, la historia, el pasado | «¿Qué traes contigo cuando empiezas?» |
+| **Derecha** | Lo que va hacia delante, el proyecto, el futuro | «¿Qué falta por ocupar? ¿Qué no te atreves a poner ahí?» |
+| **Arriba** | Lo ideal, la imagen, lo que se aspira | «¿Qué imaginas? ¿Qué queda en el aire?» |
+| **Abajo** | El cuerpo, la base, lo material | «¿Qué pesa? ¿Qué te sostiene?» |
+| **Bordes** | El límite con el contexto | «¿Qué no sale de la hoja?» |
 
-No son significados universales. Son una lente para preguntar: «¿qué hay aquí?», «¿qué dejarías en el centro?», «¿qué se queda en el borde?».
+**De dónde viene este mapa.** Es una convención de la **tradición proyectiva** (el test del árbol, el HTP): izquierda-pasado, derecha-futuro, arriba-lo ideal, abajo-lo material, centro-presente. No es doctrina oficial de NeuroGraphica, y no tiene validación psicométrica. Se usa como lente para preguntar, no como código que se impone.
+
+**Dónde sí tiene anclaje en el método.** En el borde. La línea neurográfica **debe llegar a los bordes**; una línea que se detiene antes no atravesó el campo. Ahí la lectura del borde no es tradición: es fidelidad técnica, y se puntúa en T1.
+
+### El recorrido
+
+Las zonas dicen **dónde** está; el recorrido dice **por dónde va la mirada**. Mira:
+
+- **Por dónde entra:** ¿qué atrae primero la vista? ¿El centro, una esquina, un color?
+- **Dónde se detiene:** ¿hay una zona que retiene y no deja seguir?
+- **Qué no se visita:** ¿qué cuadrante queda sin cruzar, sin color, sin línea?
+
+Un dibujo puede tener todas las zonas ocupadas y, aun así, evitar una esquina. Ese hueco se lee y se pregunta: «¿qué hay en esa zona que no aparece?». No es una prueba de evitación: es una pregunta.
+
+**Ejemplo:** «La mirada entra por el círculo central, baja al azul de la base y se detiene ahí; el cuadrante superior derecho queda limpio y no hay ninguna línea que lo cruce. Puede leerse como un tema que se sostiene desde el cuerpo y que todavía no ocupa el lugar de lo que imagina. ¿Te resuena?».
 
 ## 5. El color
 

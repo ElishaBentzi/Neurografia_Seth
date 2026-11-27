@@ -18,6 +18,21 @@ Pide también el algoritmo, el Tema 1.0, las escalas pre/post y, si puedes, una 
 
 Recorre la hoja dos veces. Primero un barrido global: bordes, líneas de campo, figura-fondo, grupos de color, zonas vacías, centro. Después, cuadrante a cuadrante: superior izquierdo, superior derecho, inferior izquierdo, inferior derecho.
 
+### La prueba de visión
+
+Antes de puntuar, escribe **5–7 observaciones** en el campo `observaciones` del JSON. Cada una debe nombrar **qué, dónde y cuánto**. Si no llegas a tres, no hay lectura: pide otra foto o pasa a descripción declarada.
+
+| No es una observación | Sí es una observación |
+|---|---|
+| «El dibujo está bien integrado.» | «El círculo central mide unos 6 cm y está rodeado por 4 cm de blanco; el borde derecho no tiene líneas.» |
+| «Hay carga emocional.» | «Ocho cruces sin redondear en el cuadrante inferior izquierdo; en el resto de la hoja hay tres.» |
+| «Usó azul y ocre.» | «Dos grupos de azul en la base, separados por una franja blanca; el ocre solo aparece en la figura central.» |
+| «Quedó lindo.» | «La línea llega a los cuatro bordes; el trazo se adelgaza en el borde superior.» |
+
+**Lo que la persona ya contó no cuenta.** Si dice «me bloqueo al pedir» y tú escribes «se ve el bloqueo», no observaste: reformulaste. La observación es lo que aparece en la hoja y ella no dijo.
+
+**Las etapas también se observan.** Si recibes varias imágenes del proceso, cada etapa lleva sus propias observaciones; la lectura de la serie compara qué apareció, qué desapareció y qué se movió de zona. Ver [serie-y-etapas.md](serie-y-etapas.md).
+
 | Criterio | Qué buscas | Señal de alerta |
 |---|---|---|
 | **T1 · Línea** | curvatura y dirección variables, cruces distribuidos | tramos clonados, zigzag, rectas largas |
@@ -35,17 +50,20 @@ Recorre la hoja dos veces. Primero un barrido global: bordes, líneas de campo, 
 Para cada criterio de lectura, sigue la secuencia de `lectura-neurografica.md`:
 
 0. **Preguntar:** «¿Qué ves aquí? ¿Qué te llama la atención?».
-1. **Observar:** «Yo veo…».
-2. **Asociar:** «En el método, esto se asocia con…».
-3. **Hipótesis:** «Mi lectura es que…».
-4. **Confirmar:** «¿Te resuena?».
-5. **Recomendar:** «Si es así, el siguiente paso es…».
+1. **Observar:** «Yo veo…» (5–7 observaciones concretas).
+2. **Zonas y recorrido:** «Se concentra en…; el borde… queda limpio; la mirada entra por…».
+3. **Asociar:** «En el método, esto se asocia con…».
+4. **Hipótesis:** «Mi lectura es que…».
+5. **Confirmar:** «¿Te resuena?».
+6. **Recomendar:** «Si es así, el siguiente paso es…».
 
 La lectura no se inventa: se apoya en la evidencia visual y en el marco del método. Se escribe en `lectura_texto` del JSON y el script la imprime en la devolución.
 
 ## 5. Evidencia por criterio
 
 Cada puntuación de T y L lleva una frase de evidencia. Sin evidencia, el criterio es `null` y se pide otra foto.
+
+El bloque `observaciones` es la primera evidencia: sin él, la lectura no tiene prueba de visión y el script la marca como insuficiente.
 
 | Evidencia insuficiente | Evidencia suficiente |
 |---|---|

@@ -54,6 +54,7 @@ def plantilla() -> dict:
             "modalidad": "remoto",
         },
         "modo": "imagen",
+        "observaciones": [],
         "supuesto": "",
         "pre": {"suds": None, "tension": None, "claridad": None, "tema_1_0": ""},
         "post": {"suds": None, "tension": None, "claridad": None, "tema_2_0": ""},
@@ -236,6 +237,16 @@ def validar(sesion: dict, rubrica: dict) -> list:
         errores.append("'supuesto' debe ser texto.")
     if "lectura_texto" in sesion and not isinstance(sesion["lectura_texto"], str):
         errores.append("'lectura_texto' debe ser texto.")
+    if "observaciones" in sesion:
+        obs = sesion["observaciones"]
+        if not isinstance(obs, list):
+            errores.append("'observaciones' debe ser una lista de textos.")
+        else:
+            if len(obs) > 7:
+                errores.append("'observaciones' admite como máximo 7 elementos.")
+            for i, o in enumerate(obs):
+                if not isinstance(o, str) or not o.strip():
+                    errores.append(f"'observaciones[{i}]' debe ser texto no vacío.")
 
     return errores
 
@@ -350,6 +361,12 @@ def evaluar(sesion: dict, rubrica: dict) -> dict:
     else:
         confianza = "limitada"
 
+    observaciones = [
+        str(o).strip() for o in (sesion.get("observaciones") or []) if str(o).strip()
+    ]
+    if fuente == "imagen" and len(observaciones) < 3:
+        confianza = "insuficiente"
+
     reflexion = sesion.get("reflexion", {}) or {}
     cierre_incompleto = not reflexion.get("micro_accion") or not reflexion.get("fecha_revision")
     t2 = criterios["T2"]["valor"]
@@ -438,6 +455,10 @@ def evaluar(sesion: dict, rubrica: dict) -> dict:
     avisos = []
     if fuente == "imagen" and not evidencias:
         avisos.append("La puntuación técnica y de lectura no tiene evidencias citadas.")
+    if fuente == "imagen" and len(observaciones) < 3:
+        avisos.append(
+            "Falta la prueba de visión: la lectura no cita nada que solo se vea en la hoja."
+        )
     if fuente == "autoinforme":
         avisos.append("Lectura a partir de la descripción: sin verificación visual, la técnica se estima con tope 3.")
     if parcial:
@@ -466,6 +487,7 @@ def evaluar(sesion: dict, rubrica: dict) -> dict:
     return {
         "meta": meta,
         "modo": fuente,
+        "observaciones": observaciones,
         "supuesto": str(sesion.get("supuesto", "") or "").strip(),
         "criterios": criterios,
         "bloques": bloques,
@@ -521,8 +543,17 @@ def informe_markdown(sesion: dict, r: dict, rubrica: dict, con_evidencias: bool 
     n = 1
     a(f"## {n}. Lectura del dibujo")
     a("")
+    if r["observaciones"]:
+        a("**Lo que veo:**" if r["modo"] == "imagen" else "**Lo que describes:**")
+        a("")
+        for obs in r["observaciones"]:
+            a(f"- {obs}")
+        a("")
+    elif r["modo"] == "imagen":
+        a("**Falta la prueba de visión:** no hay observaciones concretas de la hoja. La lectura que sigue es tentativa y la confianza queda en insuficiente.")
+        a("")
     if r["modo"] == "imagen":
-        a("Lo que veo y lo que el método permite leer:")
+        a("Lo que el método permite leer:")
     else:
         a("Lectura a partir de tu descripción (sin verificación visual):")
     a("")
@@ -666,6 +697,13 @@ def self_test(rubrica: dict) -> int:
     base.update({
         "meta": {"alias": "T1", "fecha": "2026-11-16", "algoritmo": "ARL", "duracion_min": 80, "nivel": "usuario_basico"},
         "modo": "imagen",
+        "observaciones": [
+            "El círculo central mide unos 6 cm y está rodeado por 4 cm de blanco.",
+            "Ocho cruces sin redondear en el cuadrante inferior izquierdo; en el resto hay tres.",
+            "El borde derecho queda limpio: ninguna línea lo alcanza.",
+            "Dos grupos de azul en la base, separados por una franja blanca.",
+            "El ocre aparece solo en la figura central.",
+        ],
         "supuesto": "Puedo pedir con calma y sin justificarme.",
         "pre": {"suds": 7, "tension": 6, "claridad": 3, "tema_1_0": "Me bloqueo al pedir un aumento"},
         "post": {"suds": 3, "tension": 2, "claridad": 7, "tema_2_0": "Puedo preparar la conversación por escrito"},
@@ -694,7 +732,17 @@ def self_test(rubrica: dict) -> int:
     check("lectura sintética presente", bool(r["lectura_sintetica"]) and len(r["lectura_detalle"]) == 4)
     md = informe_markdown(base, r, rubrica)
     check("informe incluye lectura", "Lectura del dibujo" in md and "Síntesis" in md)
+    check("informe muestra la prueba de visión", "Lo que veo" in md and "6 cm" in md)
     check("confianza media-alta", r["confianza"] == "media-alta")
+
+    sin_obs = copy.deepcopy(base)
+    sin_obs["observaciones"] = []
+    r_so = evaluar(sin_obs, rubrica)
+    md_so = informe_markdown(sin_obs, r_so, rubrica)
+    check("imagen sin observaciones baja a insuficiente", r_so["confianza"] == "insuficiente")
+    check("imagen sin observaciones pide completar", r_so["recomendacion"]["clave"] == "completar_datos")
+    check("imagen sin observaciones avisa", any("prueba de visión" in a for a in r_so["avisos"]))
+    check("imagen sin observaciones lo dice en el informe", "Falta la prueba de visión" in md_so)
 
     auto = copy.deepcopy(base)
     auto["modo"] = "autoinforme"

@@ -117,14 +117,40 @@ El desarrollo está en `references/creencias-e-imaginacion.md`. Las fuentes y lo
 
 ## Lectura neurográfica: el núcleo
 
-Toda lectura sigue esta secuencia:
+Antes de interpretar, mira. La lectura empieza por lo que solo se ve en la hoja.
+
+### La prueba de visión
+
+Si no puedes nombrar **cinco cosas que solo se ven en el dibujo** —qué, dónde y cuánto—, no la estás viendo. No interpretes: pide otra foto o pasa a descripción declarada.
+
+Una observación no es lo que la persona contó. Es lo que aparece en la hoja y ella no dijo: «ocho cruces sin redondear abajo a la izquierda», «el borde derecho está limpio», «dos grupos de azul, uno en la base». Si repites el relato con vocabulario del método, no estás leyendo el dibujo: estás reformulando lo que te dijeron.
+
+### La secuencia
 
 0. **Preguntar:** «¿Qué ves aquí? ¿Qué te llama la atención?». La asociación de la persona va primero.
-1. **Observar:** qué hay, sin adjetivos.
-2. **Asociar:** qué dicen el alfabeto, la línea, la composición, el color y el algoritmo.
-3. **Hipótesis:** qué puede significar para el tema, la creencia y el supuesto.
-4. **Confirmar:** «¿te resuena?».
-5. **Recomendar:** qué paso, algoritmo o práctica sigue.
+1. **Observar:** 5–7 observaciones concretas, con lugar y cantidad, sin adjetivos evaluativos.
+2. **Zonas y recorrido:** dónde se concentra, qué borde queda limpio, por dónde entra la mirada y dónde se detiene.
+3. **Asociar:** qué dicen el alfabeto, la línea, la composición, el color y el algoritmo.
+4. **Hipótesis:** qué puede significar para el tema, la creencia y el supuesto.
+5. **Confirmar:** «¿te resuena?».
+6. **Recomendar:** qué paso, algoritmo o práctica sigue.
+
+### El mapa de zonas
+
+| Zona | Lente | Pregunta |
+|---|---|---|
+| **Centro** | El yo, el núcleo, el presente | «¿Qué sostiene el tema?» |
+| **Izquierda** | Lo que viene de atrás, la historia, el pasado | «¿Qué traes contigo?» |
+| **Derecha** | Lo que va hacia delante, el proyecto, el futuro | «¿Qué falta por ocupar?» |
+| **Arriba** | Lo ideal, la imagen, lo que se aspira | «¿Qué imaginas?» |
+| **Abajo** | El cuerpo, la base, lo material | «¿Qué pesa y qué sostiene?» |
+| **Bordes** | El límite con el contexto | «¿Qué no sale de la hoja?» |
+
+Es una **lente de la tradición proyectiva**, no doctrina de NeuroGraphica ni ley universal. Se usa para preguntar, nunca para dictaminar: «¿qué hay aquí?», «¿qué dejarías en el centro?», «¿qué se queda en el borde?». Si la persona vive «arriba» como espiritual, se dice con sus palabras.
+
+### El recorrido
+
+Además de las zonas, mira el **camino**: por dónde entra la mirada, dónde se detiene, qué zona no se visita. Un dibujo puede tener todas las zonas ocupadas y, aun así, evitar una esquina. Ese hueco también se lee, y se pregunta.
 
 El detalle está en `references/lectura-neurografica.md`. Allí están el alfabeto, la línea, el espacio, el color, las estructuras, la creencia y la lectura por algoritmo. **Léelo antes de interpretar.**
 
@@ -211,6 +237,7 @@ El script calcula bloques, total, banda, confianza y recomendación. No sustituy
 | Frases, preguntas, check-ins y cierre | `references/guion-sesion.md` |
 | Lectura con imagen y evidencias | `references/evaluacion-por-imagen.md` |
 | Lectura sin imagen y descripción guiada | `references/evaluacion-por-autoinforme.md` |
+| Leer etapas de una hoja o una serie de sesiones | `references/serie-y-etapas.md` |
 | 15 criterios, anclajes, bandas y cuidado | `references/rubrica.md` |
 | Cuidado, autonomía, segunda opinión y datos | `references/cuidado-y-acompanamiento.md` |
 | Qué decir sobre la evidencia | `references/evidencia-y-limites.md` |
@@ -232,6 +259,8 @@ El script calcula bloques, total, banda, confianza y recomendación. No sustituy
 - Quedarte en la técnica y no leer el dibujo.
 - Leer un símbolo aislado como un código fijo.
 - Ignorar lo que la persona dice.
+- Repetir el relato con vocabulario del método y llamarlo lectura: la observación es lo que aparece en la hoja, no lo que ya te contaron.
+- Interpretar sin haber nombrado cinco cosas concretas de la imagen.
 - Convertir la lectura en una etiqueta diagnóstica.
 - Confundir deseo con supuesto: «quiero» no es «soy».
 - Forzar el sentimiento: si no se siente natural, no es el supuesto.

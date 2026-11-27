@@ -47,6 +47,10 @@ Según el glosario oficial, «una línea neurográfica no se repite en ningún t
 - Hasta los bordes de la hoja: el plano del dibujo no tiene fronteras.
 - Cruzando otras líneas y formas: los cruces son el material de trabajo.
 
+**Por qué de borde a borde.** Una línea que sale de un borde y llega a otro **atraviesa el campo**: obliga a la mano a pasar por zonas que no eligió y deja cruces donde antes no había nada. Una línea que se queda en el centro, o que da vueltas sobre sí misma, no atraviesa nada: se queda en la zona cómoda y produce un garabato. El garabato no es un error moral ni estético; es un trazo que no se atrevió a salir. Por eso la primera corrección no es «hazlo más bonito», sino «llévala hasta el borde».
+
+**Por qué despacio.** La prisa produce el mismo bucle: la mano repite lo que ya sabe. La lentitud permite cambiar de dirección antes de que el patrón se cierre. Si la persona va rápido y el trazo se vuelve automático, se para, se respira y se retoma más lento; no se corrige encima.
+
 **Qué la invalida:** rectas y geometría dura como base; patrón clonado, zigzag mecánico o motivo repetido; trazo automático sin dirección; línea que se detiene antes del borde. Los errores más comunes son de mano, no de intención: acelerar y repetir el mismo bucle, corregir con trazos encima, evitar cruzar por miedo a estropear.
 
 ## 4. El Principio de Piskarev

@@ -71,7 +71,7 @@ enlazadas desde ahí.
 .
 ├── SKILL.md                  # punto de entrada
 ├── informe-neurografia.md    # investigación completa
-├── references/               # 13 referencias de divulgación progresiva
+├── references/               # 14 referencias de divulgación progresiva
 ├── assets/                   # rúbrica, esquema, plantillas y ejemplos
 └── scripts/
     └── evaluar_sesion.py     # evaluador determinista con self-test

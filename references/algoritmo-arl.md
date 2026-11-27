@@ -66,8 +66,8 @@ Da **una instrucción por turno** y espera confirmación antes de avanzar. Los t
 1. **Encuadre y cuidado (5–8 min).** Explica qué es y qué no es, pide consentimiento, conversa sobre cómo está, confirma materiales y tiempo protegido. Deja claro que puede parar.
 2. **Tema y creencia (8–10 min).** Pide una frase concreta y en primera persona; registra **SUDS, tensión y claridad**; haz el trabajo con la creencia de §3.
 3. **Supuesto (5–8 min).** Formula el estado asumido de §4; verifica presente, naturalidad y una sola escena.
-4. **Catarsis (2–5 min).** Trazo espontáneo y rápido, **sin representar objetos ni escenas**, con el rotulador de grosor medio. Deja espacio blanco: lo necesitarás para redondear. Si la hoja se satura antes de poder conjugar, puedes romperla y hacer **un solo intento más con menos densidad**, solo si el malestar no sube. **Máximo 2 intentos de catarsis.** Después de cada intento, check-in de malestar, orientación y cuerpo; si el malestar sube, hay disociación o la hoja vuelve a saturarse, no se repite: se baja el ritmo y se acompaña.
-5. **Conjugación (20–40 min).** Todas las intersecciones, una por una: curva continua, **sin ángulos nuevos**, sin picos, grosor y tinta homogéneos. Cada cruce tiene **cuatro esquinas**; se resuelven con curvas de enlace amplias («entraditas»), no con un círculo, un cuadrado o una flor encima del cruce. Después del redondeo, **neurografiza**: revisa que ningún tramo repita el mismo patrón. Haz un check-in a mitad y una segunda pasada al final.
+4. **Catarsis (2–5 min).** Trazo espontáneo y rápido, **sin representar objetos ni escenas**, con el rotulador de grosor medio. **De borde a borde:** cada línea sale de un borde y llega a otro, y cruza la hoja; si se queda en el centro, es un garabato y no habrá campo que leer. Deja espacio blanco: lo necesitarás para redondear. Si la hoja se satura antes de poder conjugar, puedes romperla y hacer **un solo intento más con menos densidad**, solo si el malestar no sube. **Máximo 2 intentos de catarsis.** Después de cada intento, check-in de malestar, orientación y cuerpo; si el malestar sube, hay disociación o la hoja vuelve a saturarse, no se repite: se baja el ritmo y se acompaña.
+5. **Conjugación (20–40 min).** Todas las intersecciones, una por una: curva continua, **sin ángulos nuevos**, sin picos, grosor y tinta homogéneos. Cada cruce tiene **cuatro esquinas**; se resuelven con curvas de enlace amplias («entraditas»), no con un círculo, un cuadrado o una flor encima del cruce. Después del redondeo, **neurografiza**: revisa que ningún tramo repita el mismo patrón y que el trazo sea **lento y dirigido**, no el de la catarsis. Haz un check-in a mitad y una segunda pasada al final.
 6. **Figura-fondo (5–8 min).** Decide qué es figura y qué es fondo; une los bordes; ninguna celda aislada. El blanco también cuenta como celda.
 7. **Arquetipado y color (10–15 min).** Elige **2–3 grupos con sentido** y figuras grandes, medianas y pequeñas. El color integra; no decora. Si el dibujo es **monocromo declarado**, omite el color y evalúa la figura-fondo.
 8. **Líneas de campo (3–5 min).** **2–3 líneas de borde a borde**, con dirección común, que crucen el conjunto. Redondea también sus cruces.
@@ -117,6 +117,7 @@ No reproduzcas secuencias, materiales ni contenidos propietarios de las versione
 | Supuesto forzado | La persona lo dice pero no lo siente | Buscar una escena más pequeña y más natural |
 | Catarsis figurativa | Se dibuja una escena, un objeto o una persona | Volver al trazo abstracto: líneas que se cruzan |
 | Catarsis que satura | No queda blanco para redondear | Romper la hoja y repetir con menos densidad |
+| Garabato central | Las líneas se quedan en el centro y no llegan a los bordes | Una línea más que atraviese la zona vacía; de borde a borde, sin borrar |
 | Redondeo cosmético | Se suavizan solo los cruces grandes | Recorrer la hoja por cuadrantes |
 | Ángulos nuevos | El redondeo termina en otra esquina | Curva amplia; si cambias de dirección, sin pico |
 | Isla emocional | Una zona queda sin unir | Figura-fondo y una línea de conexión redondeada |
@@ -131,7 +132,7 @@ No reproduzcas secuencias, materiales ni contenidos propietarios de las versione
 - **Tema:** «En una frase, ¿qué límite concreto quieres trabajar hoy? Que sea tuyo y que puedas sostener entre 4 y 7 sobre 10.»
 - **Creencia:** «¿Qué crees que hace inevitable ese límite? Escríbelo sin corregir. ¿Qué le dirías a alguien que viniera con esa misma frase?»
 - **Supuesto:** «Si eso estuviera resuelto, ¿cómo serías tú en esa situación? Dímelo en presente, en primera persona, como si ya fuera así. ¿Se siente natural o lo estás forzando?»
-- **Catarsis:** «Durante dos minutos, traza sin pensar en una figura. No dibujes nada concreto. Deja espacios en blanco.»
+- **Catarsis:** «Durante dos minutos, traza sin pensar en una figura. No dibujes nada concreto. Cada línea sale de un borde y llega a otro: que cruce la hoja, no que se quede en el centro. Deja espacios en blanco.»
 - **Conjugación:** «Ahora vamos a suavizar cada cruce. Sin picos y sin esquinas nuevas. Si aparece una, la vuelves a redondear.»
 - **Resistencia:** «Es normal que aparezca resistencia justo aquí. No hay que forzarla: nómbrala y sigue con el siguiente cruce.»
 - **Color:** «Elige dos o tres grupos que signifiquen algo para ti. No colorees para que quede bonito.»

@@ -8,6 +8,12 @@
     "modalidad": "remoto"
   },
   "modo": "autoinforme",
+  "observaciones": [
+    "Describes un círculo central con capas alrededor.",
+    "La zona derecha queda menos trabajada que el resto.",
+    "El color agrupa la base y la figura principal.",
+    "No describes líneas de campo que lleguen al borde derecho."
+  ],
   "supuesto": "Puedo preparar la conversación y pedir la reunión con calma.",
   "pre": {
     "suds": 7,
